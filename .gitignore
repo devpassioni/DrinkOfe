@@ -1,0 +1,26 @@
+# Cole isso no terminal de uma vez:
+cat > .gitignore << 'EOF'
+# Dependências
+node_modules/
+
+# Variáveis de ambiente (nunca sobe pro GitHub!)
+.env
+.env.local
+.env.production
+
+# Prisma
+prisma/*.db
+prisma/*.db-journal
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
+EOF
